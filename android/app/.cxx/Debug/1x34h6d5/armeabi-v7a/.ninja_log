@@ -1,0 +1,14 @@
+# ninja log v5
+3	154	0	/Users/apple/MyApp/android/app/.cxx/Debug/1x34h6d5/armeabi-v7a/CMakeFiles/cmake.verify_globs	97987d1439a53d71
+18	21690	1774880694162893312	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	429ada8564fa892
+12	25579	1774880698001538978	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	e380816d1bf15bfb
+20	29292	1774880701730327565	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	dda46fce59bce69
+3	33176	1774880705629999626	CMakeFiles/appmodules.dir/OnLoad.cpp.o	45383bed981e2a11
+8	33580	1774880706046788889	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	3856f8b298467879
+16	34247	1774880706721359042	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	b2fd7d2cf084cbe8
+14	35946	1774880708391858207	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	e69a390f53b87c8
+5	38342	1774880710787183566	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	4857e96846c64c9a
+10	38514	1774880710956801058	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/apple/MyApp/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	6a14300a10485c0a
+38515	39293	1774880711777570636	/Users/apple/MyApp/android/app/build/intermediates/cxx/Debug/1x34h6d5/obj/armeabi-v7a/libreact_codegen_safeareacontext.so	38d1cf3a8011f3db
+1	41076	1774880713500985388	CMakeFiles/appmodules.dir/Users/apple/MyApp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	bb06e5e51c24e6db
+41076	41557	1774880714042361495	/Users/apple/MyApp/android/app/build/intermediates/cxx/Debug/1x34h6d5/obj/armeabi-v7a/libappmodules.so	33da602e4069dcc5
